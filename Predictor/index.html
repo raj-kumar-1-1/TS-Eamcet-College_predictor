@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Predictor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #333;
+        }
+
+        .navbar {
+            width: 100%;
+            background-color: rgba(80, 170, 230, 0.3);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            position: fixed;
+            top: 0;
+        }
+
+        .navbar h2 {
+            margin: 0;
+            color: #6a11cb;
+        }
+
+        .navbar .nav-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .navbar .nav-buttons a {
+            text-decoration: none;
+        }
+
+        .navbar .nav-buttons button {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background-color:black;
+            color: white;
+            border: none;
+            align-items: end;
+            cursor: pointer;
+            border-color: white;
+
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar .nav-buttons button:hover {
+            background-color: #1a5bbf;
+        }
+
+        .form-container {
+            width: 800px;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            margin-top: 80px; /* Adjust to position below navbar */
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, button {
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input:focus, select:focus, button:focus {
+            outline: none;
+            border-color: #2575fc;
+            box-shadow: 0 0 8px rgba(37, 117, 252, 0.6);
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        @media (max-width: 600px) {
+            .form-container {
+                width: 90%;
+            }
+        }
+
+        h1 {
+            padding-bottom: 20px;
+            color: #6a11cb;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h2>College Predictor</h2>
+        <div class="nav-buttons">
+            <a href="login.html"><button class="login">Login</button></a>
+            <a href="signup.html"><button class="signup">SignUp</button></a>
+        </div>
+    </div>
+    <div class="form-container animate__animated animate__bounceInDown">
+        <form action="login.html">
+            <h1>TS EAMCET College Predictor</h1>
+            <label for="rank">Rank:</label>
+            <input type="number" id="rank" name="rank" required>
+
+            <label for="caste">Caste:</label>
+            <select id="caste" name="caste" required>
+                <option value="OC">OC</option>
+                <option value="BC_A">BC_A</option>
+                <option value="BC_B">BC_B</option>
+                <option value="BC_C">BC_C</option>
+                <option value="BC_D">BC_D</option>
+                <option value="BC_E">BC_E</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="EWS_GEN_OU">EWS_GEN_OU</option>
+            </select>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
